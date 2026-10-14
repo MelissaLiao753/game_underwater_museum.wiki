@@ -14,7 +14,6 @@ https://www.zapsplat.com/music/game-sound-coin-collect-win-bonus/
 https://www.zapsplat.com/music/retro-game-sound-lose-life-fail/
 
 ## Buttons
-https://www.soundgator.com/product/1764-button-click-06-sound-effect 
 https://www.soundgator.com/product/1772-button-click-14-sound-effect 
 
 ## value bar filled
