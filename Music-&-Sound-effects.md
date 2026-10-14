@@ -24,8 +24,8 @@ https://www.zapsplat.com/music/classic-arcade-game-sound-simple-win-bonus/
 https://www.zapsplat.com/music/angry-man-grunt-growl-scream/
 
 ## item pick up
-https://www.soundgator.com/product/1992-pot-lid-open-01-sound-effect ( heavy ceramic object )
+https://www.soundgator.com/product/1992-pot-lid-open-01-sound-effect ( fragile  object )
 https://www.soundgator.com/product/1990-phone-pick-up-02-sound-effect ( general object )
 
-## walking:
+## walking
 https://www.soundgator.com/product/1202-footsteps-02-sound-effect
