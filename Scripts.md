@@ -1,4 +1,4 @@
-## intructions 
+## instructions 
 
 You are a robber with the goal of infiltrating an underwater museum and stealing treasures. Collect as many valuables as you can but be careful not to get caught and make sure to make it out in time!
 
